@@ -1,0 +1,52 @@
+/* 🌈 Estilo general de la página */
+body {
+  background: linear-gradient(to right, #b470fd, #7519b7);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* 🪄 Tarjeta */
+.card {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  max-width: 400px;
+  animation: floatIn 1.5s ease-out forwards;
+  opacity: 0;
+}
+
+/* ✨ Animación de entrada */
+@keyframes floatIn {
+  0% {
+    transform: translateY(-100px) scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+h1 {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 1em;
+  margin: 8px 0;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 0.85em;
+  opacity: 0.8;
+}
